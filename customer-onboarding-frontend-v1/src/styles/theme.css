@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary-blue: #0000ff;
+  --dark-blue: #16255d;
+  --hover-blue: #1e3dff;
+  --page-bg: #f5f8ff;
+  --left-gradient: linear-gradient(180deg, #f7faff, #eef5ff);
+  --card-bg: #ffffff;
+  --heading: #16255d;
+  --body: #4b5563;
+  --label: #1f2937;
+  --placeholder: #9ca3af;
+  --border: #dce4f0;
+  --card-border: #e8edf8;
+  --icon-bg: #f1f5ff;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --footer: #0a2bff;
+  --soft-shadow: 0 16px 45px rgba(22, 37, 93, 0.1);
+  --card-shadow: 0 14px 35px rgba(22, 37, 93, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  font-family: 'Inter', sans-serif;
+  color: var(--body);
+  background: var(--page-bg);
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+.primary-btn {
+  width: 100%;
+  height: 52px;
+  border-radius: 10px;
+  border: none;
+  background: var(--primary-blue);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.primary-btn:hover:not(:disabled) {
+  background: var(--hover-blue);
+  transform: translateY(-1px);
+}
+
+.primary-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--label);
+}
+
+.form-input {
+  height: 52px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: 0 16px;
+  font-size: 15px;
+  color: var(--label);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input::placeholder {
+  color: var(--placeholder);
+}
+
+.form-input:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 4px rgba(30, 61, 255, 0.15);
+}
+
+.form-input.has-error {
+  border-color: var(--error);
+}
+
+.form-error {
+  font-size: 12px;
+  color: var(--error);
+}
+
+.auth-form-fade {
+  animation: fade-up 0.25s ease;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.Toastify__toast-container {
+  width: auto;
+}
+
+.Toastify__toast {
+  border-radius: 12px;
+  font-family: 'Inter', sans-serif;
+  min-height: 54px;
+}
+
+.Toastify__toast--success {
+  background: #ecfdf3;
+  color: #15803d;
+}
+
+.Toastify__toast--error {
+  background: #fef2f2;
+  color: #b91c1c;
+}

@@ -1,0 +1,30 @@
+INSERT INTO STAFF_USER
+(
+    STAFF_ID,
+    LOGIN_ID,
+    PASSWORD,
+    FIRST_NAME,
+    LAST_NAME,
+    EMAIL,
+    ROLE,
+    ACTIVE,
+    CREATED_DATE,
+    UPDATED_DATE,
+    CREATED_BY,
+    UPDATED_BY
+)
+VALUES
+    (
+        'STF001',
+        'STAFF001',
+        'password',
+        'Admin',
+        'User',
+        'admin@yeshbank.com',
+        'ROLE_STAFF',
+        TRUE,
+        CURRENT_TIMESTAMP,
+        CURRENT_TIMESTAMP,
+        'SYSTEM',
+        'SYSTEM'
+    );

@@ -1,0 +1,40 @@
+services:
+  h2:
+    build:
+      context: ./h2
+      dockerfile: Dockerfile
+    container_name: customer-onboarding-h2
+    ports:
+      - "1521:1521"
+      - "8082:8082"
+    volumes:
+      - h2-data:/h2-data
+
+  backend:
+    build:
+      context: ./customer-onboarding-backend
+      dockerfile: Dockerfile
+    container_name: customer-onboarding-backend
+    depends_on:
+      - h2
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+    ports:
+      - "8080:8080"
+    volumes:
+      - backend-documents:/app/documents
+
+  frontend:
+    build:
+      context: ./customer-onboarding-frontend-v1
+      dockerfile: Dockerfile
+    container_name: customer-onboarding-frontend
+    depends_on:
+      - backend
+    ports:
+      - "5173:80"
+
+volumes:
+  h2-data:
+  backend-documents:
+

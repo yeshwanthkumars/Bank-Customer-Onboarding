@@ -1,0 +1,28 @@
+# Workspace-level IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+DOCKER-README.md
+
+# Runtime/generated artifacts
+logs/
+*.log
+
+# Backend build output
+customer-onboarding-backend/target/
+
+# Frontend build and local artifacts
+customer-onboarding-frontend-v1/node_modules/
+customer-onboarding-frontend-v1/dist/
+customer-onboarding-frontend-v1/dist-ssr/
+customer-onboarding-frontend-v1/.vite/
+customer-onboarding-frontend-v1/.env
+customer-onboarding-frontend-v1/.env.*
+customer-onboarding-frontend-v1/*.local
+
+# Local uploads and generated business documents
+documents/
+
+
